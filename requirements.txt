@@ -1,0 +1,4 @@
+# requirements.txt
+
+# No external dependencies required for core functionality.
+# Add more packages here if you extend the project.

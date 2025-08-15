@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Smart Task Tracker",
+			"type": "shell",
+			"command": "C:/Users/NAVEEN/AppData/Local/Programs/Python/Python313/python.exe main.py",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
